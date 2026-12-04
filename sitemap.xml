@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://christianpalyunin.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianpalyunin.com/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://christianpalyunin.com/?lang=uz"/>
+  </url>
+  <url>
+    <loc>https://christianpalyunin.com/?lang=uz</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianpalyunin.com/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://christianpalyunin.com/?lang=uz"/>
+  </url>
+</urlset>

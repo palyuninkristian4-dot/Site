@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christian Palyunin</title>
+<meta name="description" content="Christian Palyunin, Brand Director of Liliya Dulat, a conceptual fashion brand from Tashkent, and Creative Director of Fashion Skills Space.">
+<link rel="canonical" href="https://christianpalyunin.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://christianpalyunin.com/">
+<meta property="og:title" content="Christian Palyunin">
+<meta property="og:description" content="Brand Director, Liliya Dulat. Creative Director, Fashion Skills Space. Independent analyst of Central Asian fashion. Tashkent.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f1f1ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%230b0b0b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: industrial, intellectual, quiet. text only.
+   IDEA: a catalogue index that lives on Tashkent solar time: giant words, tiny coded captions.
+   PICTURE: the words themselves, set at the width of the screen; the page colour follows the sun over Tashkent.
+   COLOUR and TYPE: paper and ink by day, sundown gold near sunrise and sunset, graphite at night. Inter Tight only, three sizes.
+   LAYOUT: no rules or boxes. name, statement, index in three streams, press as excerpts, contact. */
+:root{--bg:#F1F1EF;--ink:#0B0B0B;--mute:#8A8A85;--wg:640;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:56px;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.45 "Inter Tight",system-ui,sans-serif;font-feature-settings:"tnum" 1;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-transform:inherit;letter-spacing:inherit}
+.c{font-size:11.5px;line-height:1.45;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.m{color:var(--mute)}
+.pad{padding-inline:max(3vw,14px)}
+@property --kk{syntax:"<number>";inherits:true;initial-value:1}
+.giant{margin:0;font-weight:var(--wg);font-size:clamp(64px,17.5vw,320px);line-height:.8;letter-spacing:var(--ls0,-.055em);text-transform:uppercase;white-space:nowrap}
+.r{text-align:right}
+
+.bar{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:baseline;padding-block:16px;background:var(--bg)}
+.bar nav{justify-self:end;display:flex;gap:18px}
+.bar a:hover,.bar a:focus-visible,.f button:hover,.f button:focus-visible,.now:hover{color:var(--mute)}
+
+.hero{padding-top:clamp(36px,8vh,110px)}
+.bar .who{display:inline-block;justify-self:start;font-weight:500;font-size:11.5px;line-height:.8;letter-spacing:.05em;text-transform:uppercase}
+#nm1{z-index:6;transform-origin:0 0;white-space:nowrap;width:max-content;max-width:none}
+.sd #nm1{position:sticky;top:var(--T,16px);animation:nmShrink linear both;animation-timeline:scroll(root)}
+.sd #nm2{animation:nmSlide linear both;animation-timeline:scroll(root)}
+.sd .who{animation:whoIn linear both;animation-timeline:scroll(root)}
+@keyframes nmShrink{0%{transform:scale(1);font-weight:var(--wg);letter-spacing:var(--ls0,-.055em);--kk:1;opacity:1}60%{letter-spacing:var(--ls0,-.055em);--kk:1}99.6%{opacity:1}100%{transform:scale(var(--k,.05));font-weight:500;letter-spacing:.05em;--kk:0;opacity:0}}
+@keyframes nmSlide{to{transform:translateX(100vw)}}
+@keyframes whoIn{0%,99.6%{opacity:0}100%{opacity:1}}
+.cap{display:block;padding:clamp(10px,1.3vw,16px) 0 clamp(14px,2vw,26px)}
+.dial{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-top:clamp(28px,5vw,64px)}
+.dial input{appearance:none;-webkit-appearance:none;width:min(320px,60vw);height:18px;background:transparent;cursor:ew-resize}
+.dial input::-webkit-slider-runnable-track{height:1px;background:var(--ink)}
+.dial input::-moz-range-track{height:1px;background:var(--ink)}
+.dial input::-webkit-slider-thumb{-webkit-appearance:none;width:9px;height:9px;border-radius:50%;background:var(--ink);margin-top:-4px}
+.dial input::-moz-range-thumb{width:9px;height:9px;border:0;border-radius:50%;background:var(--ink)}
+.dial input:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+
+.statement{padding-top:clamp(90px,14vw,210px)}
+.statement p{margin:0 0 0 auto;width:min(100%,24em);font-size:clamp(24px,2.9vw,42px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+
+.label{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:clamp(110px,16vw,240px);padding-bottom:clamp(18px,2vw,28px)}
+.f{display:flex;gap:16px;flex-wrap:wrap}
+.f button[aria-pressed=true]{color:var(--ink)}.f button{color:var(--mute)}
+.stream{padding-bottom:clamp(40px,6vw,88px)}
+.stream[hidden]{display:none}
+.def{display:block;max-width:34em;padding-bottom:clamp(14px,2vw,22px)}
+.def b{font-weight:500;color:var(--ink)}
+.p summary{list-style:none;cursor:pointer;display:block;padding-block:clamp(4px,.6vw,8px);transition:opacity .25s}
+.p summary::-webkit-details-marker{display:none}
+.p summary:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.w{display:block;font-weight:var(--wg);font-size:clamp(56px,14.5vw,264px);line-height:.8;letter-spacing:var(--ls0,-.055em);text-transform:uppercase;white-space:nowrap;transition:letter-spacing .7s cubic-bezier(.2,.7,.2,1)}
+.p.s .w{font-size:clamp(40px,7.4vw,136px);line-height:.84}
+.p.rt summary,.p.rt .body p{text-align:right}
+.p summary:hover .w,.p summary:focus-visible .w,.p[open] .w{letter-spacing:calc(var(--ls0,-.055em) + .037em)}
+.kz{--ls0:0em}
+.kz .k{margin-left:calc(var(--m,0) * var(--kk) * 1em)}
+.p.s{padding-block:clamp(6px,1vw,14px)}
+.meta{display:block;padding-top:clamp(6px,.8vw,10px)}
+.list:hover .p summary{opacity:.2}
+.list:hover .p summary:hover,.list .p[open] summary{opacity:1}
+.body{padding:clamp(8px,1vw,14px) 0 clamp(28px,4vw,56px)}
+.body p{margin:0 0 0 auto;width:min(100%,26em);font-size:clamp(17px,1.6vw,22px);line-height:1.25;letter-spacing:-.02em}
+.body p.src{line-height:.6;padding-top:16px;color:var(--mute)}
+.body p.src .c{line-height:1.7}
+.body p.src a{white-space:nowrap}
+.body p.src a:hover,.body p.src a:focus-visible{color:var(--ink)}
+
+.tl{display:grid;gap:clamp(10px,1.2vw,16px)}
+.tl div{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:16px;align-items:baseline}
+.tl .t{font-size:clamp(22px,2.6vw,38px);line-height:1.05;letter-spacing:-.04em}
+@media(max-width:720px){.tl div{grid-template-columns:minmax(0,1fr)}}
+.intro{margin:0 0 clamp(28px,4vw,56px);max-width:26em;font-size:clamp(22px,2.6vw,38px);line-height:1.08;letter-spacing:-.035em;text-wrap:pretty}
+.note{display:block;margin:-12px 0 clamp(28px,4vw,48px);max-width:40em}
+.chapter{padding-bottom:clamp(20px,3vw,40px)}
+.views{display:grid;gap:clamp(10px,1.4vw,18px)}
+.views div{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:clamp(10px,1.4vw,20px);align-items:baseline}
+.views .sg,.views .t{font-size:clamp(22px,2.6vw,38px);line-height:1.08;letter-spacing:-.035em}
+.views .t{max-width:26em}
+.press{display:grid;gap:clamp(36px,5vw,72px)}
+.press q,.press .t{display:block;font-size:clamp(26px,3.6vw,56px);line-height:1.02;letter-spacing:-.045em;max-width:18em;quotes:"\201C" "\201D"}
+.press a:hover q,.press a:hover .t,.press a:focus-visible q,.press a:focus-visible .t{color:var(--mute)}
+.press .c{display:block;padding-top:10px}
+
+.mail{display:block;font-weight:var(--wg);font-size:clamp(30px,7.4vw,132px);line-height:.86;letter-spacing:-.055em;overflow-wrap:anywhere}
+.mail:hover,.mail:focus-visible{color:var(--mute)}
+.links{display:flex;gap:24px;flex-wrap:wrap;padding-top:18px}
+.links a:hover{color:var(--mute)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:clamp(90px,12vw,180px) 18px}
+
+@media(max-width:720px){
+  .bar{grid-template-columns:1fr auto}.bar .sun,.bar .hm{display:none}.bar nav{gap:12px}
+  .giant{white-space:normal;overflow-wrap:anywhere}
+  .w{white-space:normal;overflow-wrap:anywhere}
+  .statement p,.body p{margin:0}
+}
+@media(hover:none){.list:hover .p summary{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="bar pad c">
+  <a class="who" href="#top" aria-label="Christian Palyunin">Christian</a>
+  <span class="sun m" id="sunline">Tashkent 41.30° N 69.24° E</span>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#research">Research</a><a href="#views">Views</a><a class="hm" href="#next">Next</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero pad" id="top" aria-label="Christian Palyunin">
+  <h1 class="giant" id="nm1">Christian</h1>
+  <span class="cap c r">Brand Director, Liliya Dulat<br><span class="m">Brend direktori / Бренд-директор</span></span>
+  <p class="giant r" id="nm2" aria-hidden="true">Palyunin</p>
+  <span class="cap c">Creative Director, Fashion Skills Space<br><span class="m">Kreativ direktor / Креативный директор</span></span>
+  <div class="dial c">
+    <span id="clock">Tashkent solar time</span>
+    <label class="m" for="t">Drag to time travel. Colour and weight follow the sun over Tashkent</label>
+    <input id="t" type="range" min="0" max="1439" step="1" value="720" aria-label="Time of day in Tashkent">
+    <button class="now m" id="now" type="button">Now</button>
+  </div>
+</section>
+
+<section class="statement pad" aria-label="Statement">
+  <p>Brand Director of Liliya Dulat, a conceptual fashion brand from Tashkent, Creative Director of Fashion Skills Space and an independent analyst of Central Asian fashion. My focus is the industry itself: brands, education and media.</p>
+</section>
+
+<section id="work" aria-label="Work">
+  <div class="chapter pad" id="ch-ld"></div>
+  <div class="chapter pad" id="ch-fss"></div>
+</section>
+
+<section id="research" aria-label="Research">
+  <div class="chapter pad" id="ch-res"></div>
+</section>
+
+<section id="views" class="pad" aria-labelledby="views-h">
+  <div class="label c"><h2 id="views-h" style="font:inherit;margin:0">Views</h2><span class="m">Opinions, not facts</span></div>
+  <div class="views">
+    <div><span class="sg">−</span><span class="t">Tashkent still has no fashion week of its own. One stage, one format, everyone in turn.</span></div>
+    <div><span class="sg">−</span><span class="t">Ten shows, ten chapans, one fabric. Nobody flies in for that.</span></div>
+    <div><span class="sg">−</span><span class="t">Culture money that goes to boutiques which need no advertising. Support the people who make culture.</span></div>
+    <div><span class="sg">−</span><span class="t">Heritage buildings opened for a VIP show and closed for everyone else. I was there too. Still against it.</span></div>
+    <div><span class="sg">−</span><span class="t">“Creative industries” where fashion is a checkbox, although it is the most profitable of them.</span></div>
+    <div><span class="sg">−</span><span class="t">Local brands copying local brands. Copy Europe’s spreadsheets, not your neighbour’s collection.</span></div>
+    <div><span class="sg">+</span><span class="t">Moda Yo‘li and every programme that starts with designers, not with a VIP list.</span></div>
+    <div><span class="sg">+</span><span class="t">A fashion centre where the community finally meets in one room.</span></div>
+    <div><span class="sg">+</span><span class="t">An audience that buys local and wears it to fashion week.</span></div>
+    <div><span class="sg">+</span><span class="t">Brands that look at Samarkand before they look at Paris.</span></div>
+    <div><span class="sg">+</span><span class="t">Cotton that surprises buyers in Milan.</span></div>
+  </div>
+</section>
+
+<section id="next" class="pad" aria-labelledby="next-h">
+  <div class="label c"><h2 id="next-h" style="font:inherit;margin:0">Next</h2></div>
+  <div class="tl">
+    <div><span class="c m">Now</span><span class="t">Preparing for Bocconi: Management for the Arts and Cultures, Milan, 2027.</span></div>
+    <div><span class="c m">Then</span><span class="t">Tashkent as a fashion capital of its own. A fashion week that travels between Tashkent, Samarkand, Bukhara and Khiva: concept first, heritage in the details. People should fly to Uzbekistan for fashion, not the other way round.</span></div>
+    <div><span class="c m">Long term</span><span class="t">Public work in culture. I want to be among the people who decide how Uzbekistan shows its culture and textiles to the world.</span></div>
+  </div>
+</section>
+
+<section id="roles" class="pad" aria-labelledby="roles-h">
+  <div class="label c"><h2 id="roles-h" class="m" style="font:inherit;margin:0">Roles</h2></div>
+  <div class="tl">
+    <div><span class="c m">Since 03.2026</span><span class="t">Brand Director, Liliya Dulat</span></div>
+    <div><span class="c m">Since 2026</span><span class="t">Creative Director, Fashion Skills Space</span></div>
+    <div><span class="c m">09.2025–03.2026</span><span class="t">Brand Strategy, Liliya Dulat</span></div>
+    <div><span class="c m">09.2023–09.2025</span><span class="t">Creative Lead, Liliya Dulat</span></div>
+    <div><span class="c m">2022–2023</span><span class="t">Digital Support, Liliya Dulat</span></div>
+  </div>
+  <div class="label c"><h2 class="m" style="font:inherit;margin:0">Studies</h2></div>
+  <div class="tl">
+    <div><span class="c m">2025 / 2026</span><span class="t">Luiss Guido Carli, Rome. Foundation Year in Social Sciences</span></div>
+    <div><span class="c m">2025</span><span class="t">INSIDE LVMH</span></div>
+    <div><span class="c m">2025</span><span class="t">Diplomat International School, Tashkent</span></div>
+    <div><span class="c m">2023</span><span class="t">ProWeb, Tashkent. Graphic and Web Design</span></div>
+  </div>
+</section>
+
+<section id="press" class="pad" aria-labelledby="press-h">
+  <div class="label c"><h2 id="press-h" class="m" style="font:inherit;margin:0">Press</h2></div>
+  <div class="press" id="press-list"></div>
+</section>
+
+<section id="contact" class="pad" aria-labelledby="contact-h">
+  <div class="label c"><h2 id="contact-h" class="m" style="font:inherit;margin:0">Contact</h2></div>
+  <a class="mail" href="mailto:hello@christianpalyunin.com">hello@christian&shy;palyunin.com</a>
+  <div class="links c">
+    <a href="https://www.instagram.com/christianpalyunin/">Instagram, @christianpalyunin</a>
+    <span class="m">Liliya Dulat, christian@liliyadulat.com</span>
+  </div>
+</section>
+</main>
+
+<footer class="pad c m"><span>© 2026 Christian Palyunin · v1.0</span><span>Toshkent / Ташкент / Tashkent</span></footer>
+
+<script>
+{
+const chapters=[
+  {el:"ch-ld",label:"Liliya Dulat",intro:"A conceptual fashion brand from Tashkent, founded by designer Liliya Palyunina in 2009. I joined at fourteen with graphics and social media and now run the brand direction. Concept first, Uzbek heritage in small doses, mostly in details you notice up close.",items:[
+{code:"LD.01",k:1,w:"Showroom",src:[["98mag","https://www.98mag.kz/stil/liliya-dulat-predstavil-zimnyuyu-kollekcziyu-s-uchastiem-svoih-klientov/"],["ELLE Uzbekistan","https://elleuzbekistan.com/en/liliya-dulat-the-clients-showroom/"]],meta:"Liliya Dulat / The Client's Showroom / 11.2026",d:"The winter capsule shot on 24 of the brand's long-standing clients instead of models, presented as an open evening at Li Vector, Tashkent City, with JACK and LIC as partners. Covered by ELLE Uzbekistan, '98mag and San Style."},
+{code:"LD.02",w:"Calico",src:[["Showroom booking","https://liliyadulat.com/pages/showroom"]],meta:"Liliya Dulat / Showroom format / 2026",d:"The renewed Liliya Dulat showroom: calico along the whole perimeter, open by appointment only, with personal work with each client."},
+{code:"LD.03",k:1,w:"Sundown",src:[["Afisha Tashkent","https://www.afisha.uz/ru/fashion/2026/07/10/liliya-dulat-meros"],["Collection archive","https://liliyadulat.com/pages/after-sundown"]],meta:"Liliya Dulat / After Sundown / Meros Gallery / 07.2026",d:"Concept and production of a chamber presentation of the summer collection for 70 guests: models living in the space, a live performance by Saya Musa, candles, food and a pop-up with sales. Rebuilt from a full show into this format in two days when the budget changed."},
+{code:"LD.04",k:1,w:"Zeta",src:[["ELLE Uzbekistan","https://elleuzbekistan.com/en/liliya-dulat-the-clients-showroom/"],["Studio Zeta","https://www.studiozeta.org/milan-showroom/"]],meta:"Liliya Dulat / Studio Zeta / Milan / 2026",d:"A Milan multibrand buyer showroom working since the 1980s. Initiated and argued for the brand's participation; lookbooks, linesheets, prices and buyer communication ahead of the September season."},
+{code:"LD.05",k:1,w:"One-Man",src:[["Harper's BAZAAR Kazakhstan","https://harpersbazaar.kz/ne-utomlennye-solncem-cto-my-uvideli-v-pervyi-den-visa-fashion-week-tashkent"],["ELLE Kazakhstan","https://elle.com.kz/vostocnaia-skazka-2-0-retro-estetika-i-gorosek-cem-udivili-dizainery-v-pervyi-den-visa-fashion-week-tashkent"],["Marie Claire Türkiye","https://www.marieclaire.com.tr/taskentten-notlar-gunesi-takip-edenler-bakanlar-ve-bakilanlar/"],["Afisha Tashkent","https://www.afisha.uz/ru/fashion/2026/06/01/liliya-dulat"],["Runway film","https://liliyadulat.com/pages/one-manshow"]],meta:"Liliya Dulat / Visa Fashion Week Tashkent / SS27 / 05.2026",d:"Show staging for the SS27 collection: music mix, timing and running order, model movement, rehearsals and coordination with the organisers."},
+{code:"LD.06",w:"Astana",src:[["El.kz","https://el.kz/ru/tursengali-alaguzov-dokazal-chto-on-ikona-stilya-v-astane_400046885/"],["Kazakh Tourism","https://event.qaztourism.kz/?lang=en&p=3119"]],meta:"Liliya Dulat / Kazakhstan Fashion Week Astana / 04.2026",d:"Show staging at Kazakhstan Fashion Week Astana, including visual material for the LED floor."},
+{code:"LD.07",w:"Hub",meta:"Liliya Dulat / International Buyers Hub",d:"International Buyers Hub chose Liliya Dulat as the showcase Uzbek brand in Tashkent and announced a global collaboration. Linesheets and lookbooks for buyers."},
+{code:"LD.08",w:"Site",src:[["liliyadulat.com","https://liliyadulat.com/"]],meta:"Liliya Dulat / liliyadulat.com / Shopify",d:"Built the brand's website as its official platform: collections, show pages, three languages, custom code, an AI chatbot and gift certificates with an authenticity check."},
+{code:"LD.09",w:"Dinner",src:[["Afisha Tashkent","https://www.afisha.uz/ru/fashion/2025/09/05/liliya-dulat-birthday"],["ELLE Uzbekistan","https://elleuzbekistan.com/en/private-evening-from-a-local-brand/"]],meta:"Liliya Dulat / 16th anniversary / Restaurant 12 / 08.2025",d:"The brand's 16th anniversary as a closed evening for its clients at Restaurant 12, supported by Woman Card and Ipak Yuli Bank. The first attempt to build an experience around the brand rather than a meeting."},
+{code:"LD.10",w:"Mark",meta:"Liliya Dulat / Second logo / print",d:"A second Liliya Dulat logo for digital, packaging and communication, and print layouts for packaging, stickers, cards and certificates."},
+{code:"LD.11",w:"System",meta:"Liliya Dulat / Brand system / since 2022",d:"Logo, colour and type system, art direction of shoots and prints, colour grading on own presets, runway film editing, and the brand's Instagram, Telegram and YouTube."},
+{code:"IPK.01",k:1,w:"Card",src:[["Ipak Yuli Bank","https://en.ipakyulibank.uz/physical/cards/sum-cards/woman-card"],["Launch film","https://www.youtube.com/watch?v=RdXGRmiPDmE"]],meta:"Ipak Yuli Bank / Woman Card × Liliya Dulat / since 2024",d:"Visual concept of the Liliya Dulat cards, carrying the brand's Uzbechechka print and logo: first a limited series for Visa Fashion Week in November 2024, then the Woman Card in March 2025. Later led the negotiations on the design licence."},
+{code:"IPK.02",w:"Creators",src:[["Ipak Yuli Bank","https://ru.ipakyulibank.uz/blog/ipak-creators/fashion-edition"]],meta:"Ipak Yuli Bank / Ipak Creators: Fashion Edition / 11.2026",d:"A creators project run together with Ipak Yuli Bank. Liliya Dulat led the press work: materials, texts, photos and outreach."}]},
+  {el:"ch-fss",label:"Fashion Skills Space",intro:"A fashion education space in Tashkent and, finally, a room where the fashion community actually meets. Five directions: art director, retail manager, garment technologist, stylist, product manager. I lead creative direction.",items:[
+{code:"FSS.01",w:"Meetup",src:[["Registration","https://sspace.uz/fashion-reg"]],meta:"Fashion Skills Space / Young designers / 01.12.2026",d:"A meetup for young designers with talks by Liliya Palyunina and guest speakers. Visual direction and communication."},
+{code:"FSS.02",k:1,w:"Marangoni",src:[["Studies & Careers","https://studcar-events.ru/marangoni-global"]],meta:"Fashion Skills Space / Istituto Marangoni evening / 16.11.2026",d:"Creative direction of the space, the press wall and the invitation for the Istituto Marangoni program presentation, organised by Studies & Careers."},
+{code:"FSS.03",w:"Opening",meta:"Fashion Skills Space / Opening evening / 11.10.2026",d:"The opening evening of the centre: concept, visual solution, zones, light, entrance and navigation."},
+{code:"FSS.04",w:"Space",meta:"Fashion Skills Space / Identity / 2026",d:"Logo, visual language and social media: a trapezoid with an F cut out in negative space."},
+{code:"FSS.05",w:"Platform",meta:"Fashion Skills Space / fashionspace.uz / demo",d:"Visual design for fashionspace.uz, a platform connecting photographers, videographers, designers and stylists with brands."}]},
+  {el:"ch-res",label:"Research",intro:"Independent. In 2026 I mapped fashion brands across Uzbekistan, Kazakhstan, Kyrgyzstan and Tajikistan. Two markets matter: Uzbekistan and Kazakhstan. Uzbekistan is stronger in fashion, and here is why.",note:"Disclosure: Liliya Dulat is my mother's brand and I run its direction. Read accordingly.",items:[
+    {code:"R.01",k:1,w:"Demand",meta:"Moda Yo‘li / young designers",d:"Moda Yo‘li, a national competition for young designers aged 14 to 30 backed by the Youth Affairs Agency, drew hundreds of applications. The desire is there. The infrastructure is what is missing."},
+    {code:"R.02",k:1,w:"Loyalty",meta:"Tashkent vs Almaty / fashion week audiences",d:"At fashion week in Tashkent, by my rough count, nine guests out of ten wear local brands. In Almaty they come in luxury. No other market in the region buys its own designers like this."},
+    {code:"R.03",w:"Heritage",meta:"Uzbekistan vs Kazakhstan",d:"Kazakhstan is the main competitor and still weaker in fashion. Uzbekistan has the deeper textile and decorative heritage: fabrics, ornament, craft. Heritage is the unfair advantage."},
+    {code:"R.04",k:1,w:"Identity",meta:"Europe as a system, not a look",d:"Brands that copy Europe's look disappear into it. Take Europe's systems instead: operations, wholesale, marketing. For the look, Uzbekistan already has architecture, colour, fabric, food and symbols to draw on."},
+    {code:"R.05",w:"Chapans",meta:"Ethnic saturation",d:"Everyone found out ethnic is cool. Now ten brands make the same chapan from the same fabric and drown in each other. Only a hard concept survives: Liliya Dulat, LALI, J.Kim, Dildora Kasimova."},
+    {code:"R.06",k:1,w:"Gesture",meta:"Heritage vs authorship",d:"Heritage is public domain: ikat, doppi, piala, cotton. A gesture is not. Stacked doppi read as Liliya Dulat, an upside-down piala reads as Dildora Kasimova. The real problem is local brands copying each other's gestures."},
+    {code:"R.07",w:"Cloth",meta:"Milan / buyer feedback",d:"In Milan, buyers touched our cotton, knit, suiting and ikat and were surprised by the level. Honest caveat: not every brand sources like that."},
+    {code:"R.08",w:"Gaps",meta:"Missing professions",d:"What the industry lacks: art directors, photographers who shoot at glossy level, video production, stylists, and fashion bloggers with real audiences instead of bought ones."},
+    {code:"R.09",k:1,w:"$2.6bn",meta:"Textile exports, 2025 / source: gov.uz",d:"Uzbekistan's textile exports in 2025. Raw cotton exports stopped in 2020, so the fibre now stays in the country. My thesis: fashion pulls textiles and textiles pull fashion. For the state, it is the obvious bet."}]}
+];
+const press=[
+  {q:"If the showroom is now about the client, we should shoot our clients, not models",src:"Christian Palyunin in '98mag, 30.11.2026. Translated from Russian",url:"https://www.98mag.kz/stil/liliya-dulat-predstavil-zimnyuyu-kollekcziyu-s-uchastiem-svoih-klientov/"},
+  {q:"He sees many things from another angle, with a more strategic and practical eye",src:"Liliya Palyunina in ELLE Uzbekistan, 27.11.2026",url:"https://elleuzbekistan.com/en/liliya-dulat-the-clients-showroom/"},
+  {t:"Liliya Dulat, The Client's Showroom",src:"San Style, 2026",url:""}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let alt=false;
+for(const c of chapters){
+  alt=false;
+  document.getElementById(c.el).innerHTML=`<div class="label c"><h2 style="font:inherit;margin:0">${esc(c.label)}</h2><span class="m">${c.items.length} ${c.el==="ch-res"?"findings":"projects"}</span></div>
+  <p class="intro">${esc(c.intro)}</p>${c.note?`<span class="note c m">${esc(c.note)}</span>`:""}
+  <div class="list">${c.items.map(p=>{if(!p.k)alt=!alt;return `<details class="p${p.k?"":" s"+(alt?" rt":"")}"><summary><span class="w">${esc(p.w)}</span><span class="meta c"><span class="m">${esc(p.code)}</span> &nbsp;${esc(p.meta)}</span></summary><div class="body"><p>${esc(p.d)}</p>${p.src?`<p class="src"><span class="c">${p.src.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" / ")}</span></p>`:""}</div></details>`}).join("")}</div>`;
+}
+document.getElementById("press-list").innerHTML=press.map(r=>{
+  const inner=r.q?`<q>${esc(r.q)}</q>`:`<span class="t">${esc(r.t)}</span>`;
+  return `<div>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${inner}</a>`:inner}<span class="c m">${esc(r.src)}</span></div>`;}).join("");
+
+/* Tashkent solar palette */
+const LAT=41.2995,LON=69.2401,TZ=5;
+const rad=Math.PI/180;
+function sun(date){
+  const start=Date.UTC(date.getUTCFullYear(),0,0);
+  const doy=Math.floor((date-start)/864e5);
+  const g=2*Math.PI/365*(doy-1);
+  const eq=229.18*(0.000075+0.001868*Math.cos(g)-0.032077*Math.sin(g)-0.014615*Math.cos(2*g)-0.040849*Math.sin(2*g));
+  const dec=0.006918-0.399912*Math.cos(g)+0.070257*Math.sin(g)-0.006758*Math.cos(2*g)+0.000907*Math.sin(2*g)-0.002697*Math.cos(3*g)+0.00148*Math.sin(3*g);
+  const ha=Math.acos(Math.cos(90.833*rad)/(Math.cos(LAT*rad)*Math.cos(dec))-Math.tan(LAT*rad)*Math.tan(dec))/rad;
+  const rise=720-4*(LON+ha)-eq+TZ*60, set=720-4*(LON-ha)-eq+TZ*60;
+  return {rise,set};
+}
+const P={night:[16,16,15,230,227,220,125,122,115,290],day:[241,241,239,11,11,11,138,138,133,640],gold:[233,218,190,26,20,12,140,122,94,460]};
+const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k));
+const W=40;
+function palette(m,{rise,set}){
+  const seg=(x,a,b)=>Math.min(1,Math.max(0,(x-a)/(b-a)));
+  if(m<rise-W||m>set+W)return P.night;
+  if(m<rise)return mix(P.night,P.gold,seg(m,rise-W,rise));
+  if(m<rise+W)return mix(P.gold,P.day,seg(m,rise,rise+W));
+  if(m<set-W)return P.day;
+  if(m<set)return mix(P.day,P.gold,seg(m,set-W,set));
+  return mix(P.gold,P.night,seg(m,set,set+W));
+}
+const hhmm=m=>{m=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
+const dur=m=>Math.floor(m/60)+"h "+String(Math.round(m%60)).padStart(2,"0")+"m";
+const root=document.documentElement,slider=document.getElementById("t"),clock=document.getElementById("clock"),line=document.getElementById("sunline");
+let live=true;
+function tashkentNow(){const n=new Date(Date.now()+TZ*36e5);return n.getUTCHours()*60+n.getUTCMinutes()}
+function render(m){
+  const s=sun(new Date());
+  const [r,g,b,ir,ig,ib,mr,mg,mb,wg]=palette(m,s);
+  root.style.setProperty("--wg",wg);
+  kissSoon(wg);
+  root.style.setProperty("--bg",`rgb(${r},${g},${b})`);
+  root.style.setProperty("--ink",`rgb(${ir},${ig},${ib})`);
+  root.style.setProperty("--mute",`rgb(${mr},${mg},${mb})`);
+  root.style.colorScheme=r<100?"dark":"light";
+  let next;
+  if(m<s.rise)next="Sunrise in "+dur(s.rise-m);
+  else if(m<s.set)next="Sunset in "+dur(s.set-m);
+  else next="Sunrise in "+dur(1440-m+s.rise);
+  const txt=`Tashkent 41.30° N 69.24° E · ${hhmm(m)} · ${next}`;
+  line.textContent=txt;
+  clock.textContent=(live?"Now ":"")+hhmm(m)+" · Sunrise "+hhmm(s.rise)+" · Sunset "+hhmm(s.set);
+}
+function tick(){if(live){const m=tashkentNow();slider.value=m;render(m)}}
+slider.addEventListener("input",()=>{live=false;render(+slider.value)});
+document.getElementById("now").addEventListener("click",()=>{live=true;tick()});
+tick();
+const timer=setInterval(tick,30000);
+
+/* letters kiss: per-pair spacing from glyph outlines, like a set logotype */
+const Kiss=(()=>{
+  const S=120,W=S*2,H=Math.round(S*1.5),OX=Math.round(S*.4),OY=Math.round(S*1.2);
+  const cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  const cx=cv.getContext("2d",{willReadFrequently:true});
+  let cache=new Map(),lastW=-1,fam="";
+  const prof=(ch,wg)=>{
+    const key=wg+"|"+ch;if(cache.has(key))return cache.get(key);
+    cx.clearRect(0,0,W,H);cx.font=`${wg} ${S}px ${fam}`;cx.fillStyle="#000";cx.fillText(ch,OX,OY);
+    const d=cx.getImageData(0,0,W,H).data,L=new Array(H).fill(null),R=new Array(H).fill(null);
+    for(let y=0;y<H;y++){let a=-1,b=-1;for(let x=0;x<W;x++){if(d[(y*W+x)*4+3]>110){if(a<0)a=x;b=x}}if(a>=0){L[y]=a-OX;R[y]=b-OX}}
+    const p={L,R,adv:cx.measureText(ch).width};cache.set(key,p);return p;
+  };
+  /* base rhythm stays the tight -0.055em. only pairs that collide or nearly
+     collide at that tracking are corrected: point contacts (rounds, diagonals,
+     arm ends) are set to a clean kiss, stem-to-stem contacts to a hairline,
+     punctuation gets air. everything else keeps its spacing */
+  const kiss=-.004*S,snap=.035*S,hair=.03*S,air=.06*S,isA=c=>/[A-Z0-9\u0400-\u04FF]/.test(c);
+  const set=(el,wg)=>{
+    const txt=(el.dataset.t??(el.dataset.t=el.textContent)).toUpperCase();
+    const ch=[...txt];let html="";
+    for(let i=0;i<ch.length;i++){
+      let m=0;
+      if(i>0){
+        const a=prof(ch[i-1],wg),b=prof(ch[i],wg),ns=[];let touch=null;
+        for(let y=0;y<H;y++){if(a.R[y]!==null&&b.L[y]!==null){const n=a.R[y]-b.L[y];ns.push(n);if(touch===null||n>touch)touch=n}}
+        const base=a.adv-.055*S;let dist=base;
+        if(touch!==null){
+          const g=base-touch;
+          if(!isA(ch[i-1])||!isA(ch[i])){if(g<air)dist=touch+air}
+          else if(ns.filter(n=>touch-n<=.015*S).length>.45*ns.length){if(g<hair)dist=touch+hair}
+          else if(g<snap)dist=touch+kiss;
+        }
+        m=(dist-a.adv)/S;
+      }
+      const c=ch[i]===" "?"&nbsp;":esc(ch[i]);
+      html+=i?`<span class="k" style="--m:${m.toFixed(4)}">${c}</span>`:`<span class="k">${c}</span>`;
+    }
+    el.setAttribute("aria-label",el.dataset.t);
+    el.innerHTML=`<span aria-hidden="true">${html}</span>`;
+    el.classList.add("kz");
+  };
+  const run=(wg,force)=>{
+    const els=document.querySelectorAll(".giant,.w");if(!els.length)return;
+    const f=getComputedStyle(els[0]).fontFamily;
+    if(f!==fam){fam=f;cache=new Map();lastW=-1}
+    if(!force&&document.fonts&&!document.fonts.check(`${wg} 20px ${fam}`)){
+      document.fonts.load(`${wg} 20px ${fam}`).then(()=>run(wg,true),()=>run(wg,true));return;
+    }
+    if(Math.abs(wg-lastW)<20)return;lastW=wg;if(cache.size>2000)cache=new Map();
+    els.forEach(el=>set(el,Math.round(wg)));
+  };
+  return {run};
+})();
+var kissT=0;
+function kissSoon(wg){clearTimeout(kissT);kissT=setTimeout(()=>Kiss.run(wg),120)}
+if(document.fonts)document.fonts.ready.then(()=>kissSoon(+getComputedStyle(root).getPropertyValue("--wg")||640));
+
+/* name travels into the bar: scroll-driven CSS, JS only measures */
+if(window.CSS&&CSS.supports("animation-timeline: scroll()")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const n1=document.getElementById("nm1"),n2=document.getElementById("nm2"),who=document.querySelector(".who"),hero=document.getElementById("top");
+  const setup=()=>{
+    root.classList.remove("sd");
+    const y=scrollY;
+    const a=n1.getBoundingClientRect(),w=who.getBoundingClientRect(),h=hero.getBoundingClientRect();
+    const T=w.top, top0=a.top+y;
+    const k=parseFloat(getComputedStyle(who).fontSize)/parseFloat(getComputedStyle(n1).fontSize);
+    const stickEnd=h.bottom+y-n1.offsetHeight-T;
+    const D=Math.round(Math.min(Math.max(top0-T+1,innerHeight*.6),stickEnd-8));
+    root.style.setProperty("--T",T+"px");
+    root.style.setProperty("--k",k);
+    for(const el of [n1,n2,who])el.style.animationRange=`0px ${D}px`;
+    root.classList.add("sd");
+  };
+  setup();
+  addEventListener("resize",setup);
+  if(document.fonts)document.fonts.ready.then(setup);
+}
+}
+</script>
+</body>
+</html>
